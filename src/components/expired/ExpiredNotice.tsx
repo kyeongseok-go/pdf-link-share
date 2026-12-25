@@ -24,7 +24,7 @@ export default function ExpiredNotice() {
           "
         >
           <span>📄</span>
-          <span>PDF 링크공유기 홈으로</span>
+          <span>통신문링크 홈으로</span>
         </Link>
       </div>
     </div>

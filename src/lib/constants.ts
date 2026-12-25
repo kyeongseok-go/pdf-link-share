@@ -37,6 +37,6 @@ export const EXPIRY_DAYS: Record<ExpiryOption, number> = {
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? 'https://pdfweblink.pages.dev';
 
-export const SITE_NAME = 'PDF 링크공유기';
+export const SITE_NAME = '통신문링크';
 
 export const EXPIRING_SOON_DAYS = 3; // Warning banner when < 3 days left

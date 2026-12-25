@@ -6,7 +6,7 @@ export default function Footer() {
           업로드된 파일은 설정 기간 후 자동 삭제되며, 열람 외 용도로 사용되지 않습니다.
         </p>
         <div className="mt-4 flex items-center justify-center gap-4 text-sm text-muted">
-          <span>📄 PDF 링크공유기</span>
+          <span>📄 통신문링크</span>
           <span>·</span>
           <span>© {new Date().getFullYear()}</span>
         </div>

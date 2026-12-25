@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
-export const alt = 'PDF 링크공유기 | 파일을 링크로, 안전하게 공유하세요';
+export const alt = '통신문링크 | PDF를 링크로, 안전하게 공유하세요';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -66,7 +66,7 @@ export default function Image() {
             letterSpacing: '-1px',
           }}
         >
-          PDF 링크공유기
+          통신문링크
         </div>
 
         {/* 슬로건 */}
@@ -77,7 +77,7 @@ export default function Image() {
             fontWeight: 400,
           }}
         >
-          파일을 링크로, 안전하게 공유하세요
+          PDF를 링크로, 안전하게 공유하세요
         </div>
 
         {/* 하단 태그 */}

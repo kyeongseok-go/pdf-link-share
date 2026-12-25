@@ -13,7 +13,7 @@ export default function Header({ minimal = false }: HeaderProps) {
           className="flex items-center gap-2 text-primary font-bold text-lg hover:opacity-80 transition-opacity"
         >
           <span className="text-xl">📄</span>
-          <span>PDF 링크공유기</span>
+          <span>통신문링크</span>
         </Link>
         {!minimal && (
           <nav className="flex items-center gap-4">
