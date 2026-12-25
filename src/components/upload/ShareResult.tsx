@@ -80,7 +80,7 @@ export default function ShareResult({ result, generateQr, onReset }: ShareResult
       try {
         await navigator.share({
           title: `📄 ${result.fileName}`,
-          text: 'PDF 링크공유기로 공유된 문서입니다.',
+          text: '통신문링크로 공유된 문서입니다.',
           url: result.shareUrl,
         });
         return;
@@ -195,7 +195,7 @@ export default function ShareResult({ result, generateQr, onReset }: ShareResult
               height={200}
               className="mx-auto rounded-xl shadow-md"
             />
-            <p className="text-xs text-muted mt-3 mb-3">PDF 링크공유기</p>
+            <p className="text-xs text-muted mt-3 mb-3">통신문링크</p>
             <button
               onClick={downloadQr}
               className="

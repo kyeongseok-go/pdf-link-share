@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     canonical: '/guide',
   },
   openGraph: {
-    title: '가정통신문을 카카오톡으로 공유하는 방법 - PDF 링크공유기',
+    title: '가정통신문을 카카오톡으로 공유하는 방법 - 통신문링크',
     description:
       'PDF 파일을 링크로 변환하여 카카오톡, 문자, 밴드 등으로 간편하게 공유하는 방법을 알려드립니다.',
     type: 'article',
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
 const STEPS = [
   {
     num: '01',
-    title: 'PDF 링크공유기 접속',
-    desc: 'PDF 링크공유기 사이트에 접속합니다. 별도 앱 설치나 회원가입이 필요 없습니다.',
+    title: '통신문링크 접속',
+    desc: '통신문링크 사이트에 접속합니다. 별도 앱 설치나 회원가입이 필요 없습니다.',
   },
   {
     num: '02',
@@ -78,7 +78,7 @@ export default function GuidePage() {
               가정통신문을 카카오톡으로<br className="sm:hidden" /> 공유하는 방법
             </h1>
             <p className="text-base text-muted ko-text leading-relaxed">
-              종이 가정통신문을 디지털로 전환하고 싶으신가요? PDF 링크공유기를 사용하면 PDF 파일을
+              종이 가정통신문을 디지털로 전환하고 싶으신가요? 통신문링크를 사용하면 PDF 파일을
               링크 하나로 바꿔서 카카오톡, 문자, 네이버 밴드 등으로 간편하게 공유할 수 있습니다.
             </p>
           </div>

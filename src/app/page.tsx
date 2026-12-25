@@ -81,7 +81,7 @@ const TRUST_ITEMS = [
 const JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
-  name: 'PDF 링크공유기',
+  name: '통신문링크',
   description: 'PDF 파일을 링크로 변환하여 안전하게 공유하는 무료 서비스',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://pdfweblink.pages.dev',
   applicationCategory: 'UtilityApplication',

@@ -86,7 +86,7 @@ export default function SecurityBanner({ fileName, createdAt, expiresAt }: Secur
             </div>
 
             <div className="text-xs sm:text-sm text-muted space-y-1 pl-7 ko-text">
-              <p>이 문서는 PDF 링크공유기를 통해 안전하게 공유된 자료입니다.</p>
+              <p>이 문서는 통신문링크를 통해 안전하게 공유된 자료입니다.</p>
               <p>
                 열람 기간:{' '}
                 <span className="font-medium text-text-main">
